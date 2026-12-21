@@ -7,6 +7,6 @@ On peut ecrire un message, le modifier et le supprimer.
 PHP, MySQL (PDO), CSS
 
 ## Installation
-1. Importer `tchat.sql` dans ta base MySQL.
-2. Copier `tchat/connexion.example.php` en `tchat/connexion.php` et mettre tes identifiants.
+1. Importer `tchat.sql` dans la base MySQL.
+2. Copier `tchat/connexion.example.php` en `tchat/connexion.php` et mettre ses identifiants.
 3. Mettre le dossier `tchat` sur un serveur PHP, puis ouvrir `tchat/miniTchat.php`.
